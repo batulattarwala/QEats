@@ -8,13 +8,13 @@
 package com.crio.qeats.dto;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
-import com.mongodb.lang.NonNull;
 import java.util.ArrayList;
 import java.util.List;
 import javax.validation.constraints.NotNull;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
+import lombok.NonNull;
 
 // TODO: CRIO_TASK_MODULE_SERIALIZATION
 //  Implement Restaurant class.
@@ -35,23 +35,20 @@ import lombok.NoArgsConstructor;
 // }
 @Data
 public class Restaurant {
-  @NonNull
+  
   private String restaurantId;
-  @NonNull
+  
   private String name;
-  @NonNull
+  
   private String city;
-  @NonNull
   private String imageUrl;
-  @NonNull
+
   private float latitude;
-  @NonNull
   private float longitude;
-  @NonNull
+
   private String opensAt;
-  @NonNull
+  
   private String closesAt;
-  @NonNull
   private List<String> attributes;
 
 
