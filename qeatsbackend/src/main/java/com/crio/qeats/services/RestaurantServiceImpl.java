@@ -48,9 +48,9 @@ double servingRadiusInKm;
 double Latitude=getRestaurantsRequest.getLatitude();
 double Longitude=getRestaurantsRequest.getLongitude();
 boolean isPeakHour = 
-    (!currentTime.isBefore(LocalTime.of(8, 0)) && currentTime.isBefore(LocalTime.of(10, 0))) ||
-    (!currentTime.isBefore(LocalTime.of(13, 0)) && currentTime.isBefore(LocalTime.of(14, 0))) ||
-    (!currentTime.isBefore(LocalTime.of(19, 0)) && currentTime.isBefore(LocalTime.of(21, 0)));
+    (!currentTime.isBefore(LocalTime.of(8, 0)) && !currentTime.isAfter(LocalTime.of(10, 0))) ||
+    (!currentTime.isBefore(LocalTime.of(13, 0)) && !currentTime.isAfter(LocalTime.of(14, 0))) ||
+    (!currentTime.isBefore(LocalTime.of(19, 0)) && !currentTime.isAfter(LocalTime.of(21, 0)));
 if(isPeakHour)
 {
 servingRadiusInKm=peakHoursServingRadiusInKms;
