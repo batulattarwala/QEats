@@ -9,6 +9,8 @@ package com.crio.qeats.dto;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import java.io.IOException;
+import java.util.ArrayList;
+import java.util.List;
 import org.json.JSONException;
 import org.junit.jupiter.api.Test;
 import org.skyscreamer.jsonassert.JSONAssert;
@@ -33,13 +35,12 @@ class RestaurantTest {
             + "    \"South Indian\"\n"
             + "  ]\n"
             + "}";
-
-    // Setting up a restaurant object for testing. The following ensures that restaurant
-    // object can deserialize the right restaurant json.
-    Restaurant restaurant = new Restaurant();
+     List<String>attributes=new ArrayList<>();
+     attributes.add("Tamil");
+     attributes.add("South Indian");
+    Restaurant restaurant = new Restaurant("10","A2B","Hsr Layout","www.google.com",20.027,30.0,"18.00","23.00",attributes);
     restaurant = new ObjectMapper().readValue(jsonString, Restaurant.class);
 
-    // Deserialize the Json string from Restaurant class to ensure its done cleanly.
     String actualJsonString = "";
     actualJsonString = new ObjectMapper().writeValueAsString(restaurant);
     JSONAssert.assertEquals(jsonString, actualJsonString, true);

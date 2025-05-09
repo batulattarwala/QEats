@@ -8,6 +8,7 @@
 package com.crio.qeats.dto;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
+import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import java.util.ArrayList;
 import java.util.List;
 import javax.validation.constraints.NotNull;
@@ -34,6 +35,9 @@ import lombok.NonNull;
 //  ]
 // }
 @Data
+@AllArgsConstructor
+@NoArgsConstructor
+@JsonIgnoreProperties(ignoreUnknown=true)
 public class Restaurant {
   
   private String restaurantId;
@@ -43,8 +47,8 @@ public class Restaurant {
   private String city;
   private String imageUrl;
 
-  private float latitude;
-  private float longitude;
+  private double latitude;
+  private double longitude;
 
   private String opensAt;
   
