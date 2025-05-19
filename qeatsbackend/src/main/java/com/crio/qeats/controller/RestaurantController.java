@@ -90,7 +90,6 @@ public class RestaurantController {
   //
   // HTTP Code: 200
   // {
-  //  "menu": {
   //    "items": [
   //      {
   //        "attributes": [
@@ -126,16 +125,12 @@ public class RestaurantController {
   //     return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR).build();  
   //   }
   // }
-  
-
-
-
-
-
-
-
-
-
-
 }
+
+
+
+
+
+
+
 

@@ -12,10 +12,6 @@
     ]
   },
   {
-    "restaurantId": "11",
-    "name": "A2B",
-    "city": "Btm Layout",
-    "imageUrl": "www.google.com",
     "latitude": 20.0269,
     "longitude": 30.00,
     "attributes": [
