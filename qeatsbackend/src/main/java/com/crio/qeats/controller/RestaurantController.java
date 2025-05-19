@@ -35,6 +35,7 @@ import org.slf4j.LoggerFactory;
 // Implement Controller using Spring annotations.
 // Remember, annotations have various "targets". They can be class level, method level or others.
 //@RequestMapping(RESTAURANT_API_ENDPOINT)
+@RestController
 @RequestMapping("/qeats/v1")
 public class RestaurantController {
   private static final Logger log = LoggerFactory.getLogger(RestaurantController.class);
